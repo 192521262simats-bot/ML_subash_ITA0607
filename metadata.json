@@ -1,0 +1,6 @@
+{
+  "name": "RecEngine.AI",
+  "description": "Personalized Product Recommendation Engine using Collaborative Filtering, KNN, and Cosine Similarity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
